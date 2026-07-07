@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f6f5ff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+        }
+
+        .login-container {
+            background: white;
+            padding: 35px;
+            width: 320px;
+            border-radius: 15px;
+            box-shadow: 0px 4px 18px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+            color: #6a5acd;
+        }
+
+        input {
+            width: 100%;
+            padding: 12px;
+            margin: 10px 0;
+            border-radius: 8px;
+            border: 1px solid #bdb7ff;
+            background: #f0edff;
+        }
+
+        button {
+            width: 100%;
+            padding: 12px;
+            background: #6a5acd;
+            color: white;
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            margin-top: 10px;
+        }
+
+        button:hover {
+            background: #5848c2;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="login-container">
+    <h2>Welcome Back!</h2>
+
+    <form id="loginForm">
+        <input type="text" id="username" placeholder="Enter Username" autocomplete="off" required>
+        <input type="password" id="password" placeholder="Enter Password" autocomplete="new-password" required>
+        <button type="submit">Login</button>
+    </form>
+</div>
+
+<script>
+    document.getElementById("loginForm").addEventListener("submit", function (e) {
+        e.preventDefault();
+
+        // Redirect to index.html
+        window.location.href = "index.html";
+    });
+</script>
+
+</body>
+</html>
+
